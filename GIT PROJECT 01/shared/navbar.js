@@ -24,7 +24,7 @@
 
     var desktopLinks =
       '<a href="' + root + 'neetushree/services.html" class="' + (active === 'services' ? 'active' : '') + '">Services</a>' +
-      '<a href="' + root + 'index.html#how-it-works">How it works</a>' +
+      '<a href="' + root + 'nikhith/index.html#how-it-works">How it works</a>' +
       '<a href="' + root + 'naveen/about.html" class="' + (active === 'about' ? 'active' : '') + '">About</a>' +
       '<a href="' + root + 'naveen/contact.html" class="' + (active === 'contact' ? 'active' : '') + '">Contact</a>' +
       roleLinks;
@@ -48,7 +48,7 @@
       navTarget.innerHTML =
         '<header class="site-nav-wrap">' +
           '<nav class="site-nav-pill" aria-label="Primary navigation">' +
-            '<a href="' + root + 'index.html" class="nav-brand">' +
+            '<a href="' + root + 'nikhith/index.html" class="nav-brand">' +
               '<span class="nav-brand-mark" aria-hidden="true">' +
                 '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">' +
                   '<rect x="2" y="2" width="5" height="5" rx="1" fill="currentColor"/>' +
@@ -97,7 +97,7 @@
           '<div class="container">' +
             '<div class="footer-grid">' +
               '<div class="footer-brand-col">' +
-                '<a href="' + root + 'index.html" class="footer-brand">fixit</a>' +
+                '<a href="' + root + 'nikhith/index.html" class="footer-brand">fixit</a>' +
                 '<p style="color:#8E8E96;font-size:13px;margin-top:12px;max-width:24ch;">Local electricians, plumbers and technicians across Bengaluru.</p>' +
               '</div>' +
               '<div class="footer-col">' +
@@ -114,7 +114,7 @@
               '<div class="footer-col">' +
                 '<h4>Platform</h4>' +
                 '<ul>' +
-                  '<li><a href="' + root + 'index.html#how-it-works">How it works</a></li>' +
+                  '<li><a href="' + root + 'nikhith/index.html#how-it-works">How it works</a></li>' +
                   '<li><a href="' + root + 'neetushree/signup.html?role=provider">Join as a pro</a></li>' +
                   '<li><a href="' + root + 'neetushree/services.html">Browse pros</a></li>' +
                   '<li><a href="' + root + 'naveen/my-bookings.html">My bookings</a></li>' +

@@ -1,8 +1,15 @@
 /* Nikhith — Landing Page Logic (classic script) */
 (function () {
-  window.FixItNav.init({ root: '', active: 'home' });
+  window.FixItNav.init({ root: '../', active: 'home' });
 
   var esc = window.FixItAuth.escapeHtml;
+
+  // Seed images are stored as paths relative to the site root (e.g. "nikhith/img/...").
+  // This page lives one level deep, so prefix them unless they are absolute URLs.
+  function asset(path) {
+    var p = String(path || '');
+    return /^(?:[a-z][a-z0-9+.-]*:|\/)/i.test(p) ? p : '../' + p;
+  }
   var areaSelect = document.getElementById('hero-area');
   var searchForm = document.getElementById('hero-search-form');
   var queryInput = document.getElementById('hero-query');
@@ -29,7 +36,7 @@
       var params = [];
       if (q) params.push('q=' + q);
       if (area) params.push('area=' + area);
-      window.location.href = 'neetushree/services.html' + (params.length ? '?' + params.join('&') : '');
+      window.location.href = '../neetushree/services.html' + (params.length ? '?' + params.join('&') : '');
     });
   }
 
@@ -45,14 +52,14 @@
     servicesList.innerHTML = categories.map(function (cat, idx) {
       var num = (idx + 1 < 10 ? '0' : '') + (idx + 1);
       return (
-        '<a class="service-row" href="neetushree/services.html?category=' + encodeURIComponent(cat.name) + '">' +
+        '<a class="service-row" href="../neetushree/services.html?category=' + encodeURIComponent(cat.name) + '">' +
           '<div class="service-row-left">' +
             '<span class="service-num">' + num + '</span>' +
             '<span class="service-name">' + esc(cat.name) + '</span>' +
           '</div>' +
           '<div class="service-row-right">' +
             '<span class="service-arrow" aria-hidden="true">&rarr;</span>' +
-            '<img class="service-thumb" src="' + esc(cat.image) + '" alt="' + esc(cat.name) + ' technician at work">' +
+            '<img class="service-thumb" src="' + esc(asset(cat.image)) + '" alt="' + esc(cat.name) + ' technician at work">' +
           '</div>' +
         '</a>'
       );
@@ -68,9 +75,9 @@
     topProvidersEl.innerHTML = topFour.map(function (pro) {
       var ratingText = pro.reviewCount > 0 ? Number(pro.rating || 0).toFixed(1) : 'New';
       return (
-        '<a class="provider-card" href="neha/profile.html?id=' + encodeURIComponent(pro.id) + '">' +
+        '<a class="provider-card" href="../neha/profile.html?id=' + encodeURIComponent(pro.id) + '">' +
           '<div class="provider-card-media">' +
-            '<img class="provider-card-img" src="' + esc(pro.photo) + '" alt="' + esc(pro.name) + ' — ' + esc(pro.category) + '">' +
+            '<img class="provider-card-img" src="' + esc(asset(pro.photo)) + '" alt="' + esc(pro.name) + ' — ' + esc(pro.category) + '">' +
           '</div>' +
           '<div>' +
             '<div class="provider-card-name">' + esc(pro.name) + '</div>' +

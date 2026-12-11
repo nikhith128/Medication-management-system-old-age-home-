@@ -4,7 +4,7 @@ A local home-service booking web application for finding and booking verified el
 
 ## How to Run
 
-Open `index.html` directly in any modern browser (Chrome, Edge, Firefox, or Safari). All seeded data and bookings persist locally in `localStorage` through `shared/data.js`.
+Open `nikhith/index.html` directly in any modern browser (Chrome, Edge, Firefox, or Safari). All seeded data and bookings persist locally in `localStorage` through `shared/data.js`.
 
 ## Demo Logins
 
@@ -23,7 +23,7 @@ One-click demo sign-in buttons for Customer, Provider, and Admin are also availa
 - **12 Approved Providers** (+ 1 pending provider awaiting admin approval)
 - **End-to-End Booking Flow:**
   1. Sign in as a customer (`aarav@fixit.in`)
-  2. Search from `index.html` or filter in `neetushree/services.html`
+  2. Search from `nikhith/index.html` or filter in `neetushree/services.html`
   3. Open a technician's profile in `neha/profile.html` and click **Book now**
   4. Schedule a two-hour slot in `neha/booking.html` (pay technician directly after completion)
   5. Sign in as the provider (`kiran@fixit.in`) on `naveen/provider-dashboard.html`: **Accept** &rarr; **Start job** (In progress) &rarr; **Mark completed**
@@ -39,7 +39,7 @@ One-click demo sign-in buttons for Customer, Provider, and Admin are also availa
 - `shared/navbar.js` — Shared floating pill navbar and footer with relative path support
 
 ### Nikhith — Landing Page & Visual Assets
-- `index.html` — Editorial landing page, hero search, service rows, how it works, top-rated pros, pro CTA
+- `nikhith/index.html` — Editorial landing page, hero search, service rows, how it works, top-rated pros, pro CTA
 - `nikhith/landing.js` — Hero search routing, dynamic service list, top 4 rated providers
 - `nikhith/img/` — Local service thumbnails (`service_*.jpg`) and provider photos (`pro_1.jpg`–`pro_12.jpg`)
 

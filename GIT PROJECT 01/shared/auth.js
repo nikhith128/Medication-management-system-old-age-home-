@@ -71,7 +71,7 @@
 
     logout: function (root) {
       window.FixItData.clearSession();
-      window.location.href = (root || '') + 'index.html';
+      window.location.href = (root || '') + 'nikhith/index.html';
     },
 
     getDashboardPath: getDashboardPath,
